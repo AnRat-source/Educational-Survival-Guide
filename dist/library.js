@@ -70,6 +70,7 @@
       const copy = entry.querySelector('p');
       if (!link || !copy) return;
       if (link.getAttribute('href') === 'pklp-reviewer.html') copy.textContent = 'PKLP practice for when 2nd thoughts are 80% wrong. Mendelche, lock in.';
+      if (link.getAttribute('href') === 'pklp-reviewer term 2.html') copy.textContent = 'PKLP practice for when 2nd thoughts are 80% wrong. Mendelche, lock in.';
       if (link.getAttribute('href') === 'chemistry-specific-reviewer.html') copy.textContent = 'Mendelicous chemistry practice: ions, names, formulas, and no obvious distractors.';
       if (link.getAttribute('href') === 'gensci-nervous-endocrine-reviewer.html') copy.textContent = 'Neurons, reflexes, brain regions, endocrine control, and homeostasis. Lock in before the next GenSci quiz.';
       if (link.getAttribute('href') === 'chem-quiz4-reviewer.html') copy.textContent = 'Bonding, Lewis structures, polarity, VSEPR, and geometry. Mendelche, no random guessing.';
